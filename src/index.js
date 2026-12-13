@@ -4,8 +4,8 @@ import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
-import client from './apollo';
-import { ApolloProvider } from "@apollo/client/react"
+import { ApolloProvider } from '@apollo/client/react'
+import client from './client';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
